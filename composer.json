@@ -1,0 +1,9 @@
+{
+    "name": "anastasiiazaiats/my-php-app",
+    "autoload": {
+        "psr-4": {
+            "Anastasiiazaiats\\MyPhpApp\\": "src/"
+        }
+    },
+    "require": {}
+}
